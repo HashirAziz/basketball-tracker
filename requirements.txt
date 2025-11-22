@@ -1,0 +1,14 @@
+# Core Dependencies
+opencv-python==4.10.0.84
+ultralytics==8.3.0
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.14.1
+
+# Optional (for GPU support)
+# torch==2.5.1+cu118
+# torchvision==0.20.1+cu118
+# torchaudio==2.5.1+cu118
+
+# To install with GPU support, use:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118

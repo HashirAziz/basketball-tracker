@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# YOLO Models (too large for GitHub)
+*.pt
+*.pth
+*.weights
+*.onnx
+
+# Videos (too large)
+videos/*.mp4
+videos/*.avi
+videos/*.mov
+output/*.mp4
+output/*.avi
+
+# Keep sample placeholder
+!videos/.gitkeep
+!output/.gitkeep
+
+# Data files
+*.csv
+*.json
+calibration_data.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Heatmaps and outputs
+output/*.png
+output/*.jpg
+
+# Logs
+*.log
+
+# Temporary files
+temp/
+tmp/
